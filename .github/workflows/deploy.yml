@@ -40,6 +40,7 @@ jobs:
           NEXT_PUBLIC_CMS_URL: https://editor.acropolis.adesa.com.do/api
           NEXT_PUBLIC_STORE_API_URL: https://biblioteca-oina.adesa.com.do
           NEXT_PUBLIC_BIBLIOTECA_API_URL: https://biblioteca-oina.adesa.com.do
+          NEXT_PUBLIC_GA_MEASUREMENT_ID: G-JQ5KNQJ2XK
         run: npm run build
 
       - name: Upload artifact

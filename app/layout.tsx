@@ -12,6 +12,7 @@ import { CmsEditModeBootstrap } from "@/components/cms/CmsEditModeBootstrap";
 import { CmsProvider } from "@/lib/cms/provider";
 import { EditorialCmsEditProvider } from "@/components/cms/EditorialCmsEditContext";
 import { EditorialPageMedia } from "@/components/cms/EditorialPageMedia";
+import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { SiteAnalytics } from "@/components/SiteAnalytics";
 import { SITE_URL } from "@/lib/site-config";
 
@@ -66,6 +67,7 @@ export default function RootLayout({
         className={`${notoSans.variable} flex min-h-screen flex-col bg-white font-sans antialiased text-na-ink`}
       >
         <Suspense fallback={null}>
+          <GoogleAnalytics />
           <SiteAnalytics site="editorial" />
         </Suspense>
         <Suspense fallback={null}>
